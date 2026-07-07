@@ -1,0 +1,42 @@
+#Atom-ID    s-band-center    p-band-center    d-band-center (eV)
+    6         -28.616         -13.369           0.438
+    8         -28.635         -13.385           0.462
+   14         -28.632         -13.384           0.458
+   16         -28.694         -13.437           0.529
+   22         -28.632         -13.384           0.458
+   24         -28.695         -13.437           0.534
+   30         -28.617         -13.370           0.437
+   32         -28.635         -13.384           0.466
+   36          -1.286          -1.349          -1.426
+   40          -1.293          -1.021          -1.414
+   44          -1.284          -1.018          -1.413
+   48          -1.288          -1.348          -1.426
+   52         -15.710          -1.577           0.000
+   54         -15.708          -1.849           0.000
+   62         -15.297          -1.315           0.000
+   64         -15.269          -1.298           0.000
+   68         -15.710          -1.584           0.000
+   70         -15.746          -1.928           0.000
+   78         -15.417          -1.354           0.000
+   80         -15.281          -1.303           0.000
+   84         -15.712          -1.576           0.000
+   86         -15.706          -1.847           0.000
+   94         -15.298          -1.316           0.000
+   96         -15.270          -1.298           0.000
+  100         -15.698          -1.558           0.000
+  102         -15.705          -1.874           0.000
+  110         -15.270          -1.295           0.000
+  112         -15.260          -1.289           0.000
+  113           0.772         -22.923           0.000
+ 
+#Average    s-band-center    p-band-center    d-band-center (eV)
+              -19.567          -7.549          -0.999
+
+Notice:
+The energy window of integration is [-32.78 6.79].
+The calculated band-center presented here are referenced to Fermi level (E_F=0 eV).
+
+References:
+[1] Hammer, B., and Nørskov, J. K. Electronic Factors Determining the Reactivity of Metal Surfaces. Surf. Sci. 343, 211-220 (1995). DOI:10.1016/0039-6028(96)80007-0
+[2] Nørskov, J. K., Studt, F., Abild-Pedersen, F., and Bligaard, T. The Electronic Factor in Heterogeneous Catalysis, chap 8. John Wiley & Sons, 114-137 (2014). DOI:10.1002/9781118892114.ch8
+[3] Bhattacharjee, S., Waghmare, U. V., and Lee, S.-C. An Improved D-Band Model of the Catalytic Activity of Magnetic Transition Metal Surfaces. Sci. Rep. 6, 35916 (2016). DOI:10.1038/srep35916

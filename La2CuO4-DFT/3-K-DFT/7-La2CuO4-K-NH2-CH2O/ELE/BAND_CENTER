@@ -1,0 +1,15 @@
+#Atom-ID    s-band-center    p-band-center    d-band-center (eV)
+  114         -13.450          -5.319           0.000
+  119         -13.497          -3.714           0.000
+ 
+#Average    s-band-center    p-band-center    d-band-center (eV)
+              -13.478          -4.406           0.000
+
+Notice:
+The energy window of integration is [-32.86 6.79].
+The calculated band-center presented here are referenced to Fermi level (E_F=0 eV).
+
+References:
+[1] Hammer, B., and Nørskov, J. K. Electronic Factors Determining the Reactivity of Metal Surfaces. Surf. Sci. 343, 211-220 (1995). DOI:10.1016/0039-6028(96)80007-0
+[2] Nørskov, J. K., Studt, F., Abild-Pedersen, F., and Bligaard, T. The Electronic Factor in Heterogeneous Catalysis, chap 8. John Wiley & Sons, 114-137 (2014). DOI:10.1002/9781118892114.ch8
+[3] Bhattacharjee, S., Waghmare, U. V., and Lee, S.-C. An Improved D-Band Model of the Catalytic Activity of Magnetic Transition Metal Surfaces. Sci. Rep. 6, 35916 (2016). DOI:10.1038/srep35916

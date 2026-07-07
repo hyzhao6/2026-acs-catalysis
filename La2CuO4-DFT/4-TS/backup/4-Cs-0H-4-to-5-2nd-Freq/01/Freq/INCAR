@@ -1,0 +1,52 @@
+5system =  SCTE	    #name of your work
+
+#################################start setting################################
+ISTART = 0        #startjob:0-new 1-continue 2-samecut                       #
+ICHARG = 2        #charge:1-file 2-atom 10-const                             #
+INIWAV = 1        #initial electr wf.:0-lowe 1-rand                          #
+##############################################################################
+
+########################spin polarized calculation############################
+ISPIN  = 2     #spin polarized calculation:2-yes 1-no                     #
+##############################################################################
+###########################electronic relaxation##############################
+ENCUT  = 500      #                                                          #
+NELM   = 200      #max. number of electronic steps                           #
+NELMIN = 4        #min. number of electronic steps                           #
+EDIFF  = 1E-05    #stopping-criterion for electronic update                  #
+GGA    = PE       #PE/PB/LM/P1/PW/RP                                         #
+PREC   =  accurate   #normal/accurate                                           # 
+LREAL  = Auto     #false-reciprocal space,                                   #
+##############################################################################
+
+#######################ionic relaxation#######################################
+EDIFFG = -0.02    #stopping-criterion for ionic update                       #
+NSW    = 2000      #number of steps for ionic update                          #  
+IBRION = 5        #ionic relaxation method:                                  #
+ISIF   = 2        #what to relax. 2-unchange cell 3-change everything        #
+ISYM   = 2        #symmetry: 0-non symmetry, 1-use symmetry for ultrasoft,   #
+                  #2-fast symmetry for PAW potential                         #
+POTIM  = 0.015      #time-step for ionic-motion                                #
+NFREE = 2
+##############################################################################
+
+##############################smearing method#################################
+ISMEAR = 2       #-1-fermi-smearing,0-gaussian smearing,-2..-5              #
+SIGMA  = 0.2      #ISMEAR = 0, SIGMA  = 0.05                                 #
+##############################################################################
+
+###############################mixing method##################################
+ADDGRID = .TRUE.                                                            #
+ALGO = all                                                              #
+AMIX = 0.3                                                                   #
+BMIX = 0.0001                                                                  #
+##############################################################################
+
+###################################out put####################################
+LWAVE  = .FALSE.  #WAVECAR                                                   #
+LCHARG = .FALSE.  #CHGCAR  CHG                                               #
+LVTOT  = .FALSE.  #LOCPOT local potential                                    #
+LELF   = .FALSE.  #ELFCAR                                                    #
+############################################################################## 	 
+IVDW= 12 
+
